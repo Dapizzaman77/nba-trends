@@ -1,4 +1,4 @@
-window.NBA_LOG = {"updated":"2026-12-15","rows":[
+window.NBA_LOG = {"updated":"2026-12-16","rows":[
   {"d":"2025-10-22","p":"Trey Jemison III","t":"NYK","o":"CLE","h":1,"r":"W 119-111","pts":0,"reb":2,"ast":0,"stl":0,"blk":0,"tov":0,"fgm":0,"fga":0,"tpm":0,"tpa":0,"ftm":0,"fta":0},
   {"d":"2025-10-22","p":"Trae Young","t":"ATL","o":"TOR","h":1,"r":"L 118-138","pts":22,"reb":1,"ast":5,"stl":1,"blk":0,"tov":2,"fgm":5,"fga":14,"tpm":1,"tpa":7,"ftm":11,"fta":13},
   {"d":"2025-10-22","p":"Chris Boucher","t":"BOS","o":"PHI","h":1,"r":"L 116-117","pts":6,"reb":4,"ast":1,"stl":1,"blk":0,"tov":0,"fgm":2,"fga":4,"tpm":0,"tpa":2,"ftm":2,"fta":2},
@@ -20781,7 +20781,29 @@ window.NBA_LOG = {"updated":"2026-12-15","rows":[
   {"d":"2026-12-15","p":"Peyton Watson","t":"CLE","o":"SAS","h":1,"r":"L 113-117","pts":10,"reb":2,"ast":0,"stl":0,"blk":1,"tov":3,"fgm":3,"fga":8,"tpm":0,"tpa":3,"ftm":4,"fta":4},
   {"d":"2026-12-15","p":"Jaylon Tyson","t":"CLE","o":"SAS","h":1,"r":"L 113-117","pts":0,"reb":0,"ast":0,"stl":0,"blk":0,"tov":0,"fgm":0,"fga":3,"tpm":0,"tpa":2,"ftm":0,"fta":0},
   {"d":"2026-12-15","p":"Tyrese Proctor","t":"CLE","o":"SAS","h":1,"r":"L 113-117","pts":0,"reb":1,"ast":0,"stl":0,"blk":1,"tov":1,"fgm":0,"fga":1,"tpm":0,"tpa":0,"ftm":0,"fta":0},
-  {"d":"2026-12-15","p":"Meleek Thomas","t":"CLE","o":"SAS","h":1,"r":"L 113-117","pts":13,"reb":2,"ast":1,"stl":0,"blk":0,"tov":0,"fgm":5,"fga":9,"tpm":2,"tpa":4,"ftm":1,"fta":1}
+  {"d":"2026-12-15","p":"Meleek Thomas","t":"CLE","o":"SAS","h":1,"r":"L 113-117","pts":13,"reb":2,"ast":1,"stl":0,"blk":0,"tov":0,"fgm":5,"fga":9,"tpm":2,"tpa":4,"ftm":1,"fta":1},
+  {"d":"2026-12-15","p":"Aaron Gordon","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":8,"reb":8,"ast":2,"stl":2,"blk":0,"tov":0,"fgm":2,"fga":6,"tpm":0,"tpa":1,"ftm":4,"fta":4},
+  {"d":"2026-12-15","p":"Cameron Johnson","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":9,"reb":3,"ast":2,"stl":2,"blk":0,"tov":0,"fgm":3,"fga":5,"tpm":1,"tpa":3,"ftm":2,"fta":2},
+  {"d":"2026-12-15","p":"Nikola Jokic","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":30,"reb":5,"ast":6,"stl":1,"blk":0,"tov":2,"fgm":9,"fga":20,"tpm":1,"tpa":3,"ftm":11,"fta":16},
+  {"d":"2026-12-15","p":"Jamal Murray","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":20,"reb":2,"ast":2,"stl":1,"blk":1,"tov":3,"fgm":5,"fga":11,"tpm":2,"tpa":5,"ftm":8,"fta":8},
+  {"d":"2026-12-15","p":"Christian Braun","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":9,"reb":7,"ast":1,"stl":2,"blk":0,"tov":3,"fgm":3,"fga":6,"tpm":1,"tpa":4,"ftm":2,"fta":4},
+  {"d":"2026-12-15","p":"Marvin Bagley III","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":10,"reb":1,"ast":2,"stl":1,"blk":1,"tov":0,"fgm":4,"fga":4,"tpm":2,"tpa":2,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Trevon Brazile","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":2,"reb":5,"ast":0,"stl":1,"blk":0,"tov":1,"fgm":0,"fga":2,"tpm":0,"tpa":1,"ftm":2,"fta":2},
+  {"d":"2026-12-15","p":"DeMar DeRozan","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":17,"reb":4,"ast":1,"stl":1,"blk":0,"tov":3,"fgm":5,"fga":8,"tpm":1,"tpa":1,"ftm":6,"fta":6},
+  {"d":"2026-12-15","p":"Julian Strawther","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":10,"reb":1,"ast":4,"stl":2,"blk":0,"tov":3,"fgm":5,"fga":8,"tpm":0,"tpa":2,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Ryan Nembhard","t":"DEN","o":"POR","h":0,"r":"W 120-111","pts":5,"reb":2,"ast":3,"stl":1,"blk":0,"tov":1,"fgm":2,"fga":5,"tpm":1,"tpa":2,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Toumani Camara","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":13,"reb":4,"ast":2,"stl":0,"blk":0,"tov":2,"fgm":4,"fga":14,"tpm":3,"tpa":10,"ftm":2,"fta":2},
+  {"d":"2026-12-15","p":"Deni Avdija","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":25,"reb":3,"ast":6,"stl":1,"blk":2,"tov":5,"fgm":5,"fga":11,"tpm":1,"tpa":4,"ftm":14,"fta":19},
+  {"d":"2026-12-15","p":"Donovan Clingan","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":13,"reb":8,"ast":3,"stl":0,"blk":0,"tov":0,"fgm":6,"fga":7,"tpm":0,"tpa":1,"ftm":1,"fta":1},
+  {"d":"2026-12-15","p":"Ja Morant","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":21,"reb":7,"ast":4,"stl":2,"blk":0,"tov":4,"fgm":9,"fga":18,"tpm":1,"tpa":5,"ftm":2,"fta":2},
+  {"d":"2026-12-15","p":"Jayson Kent","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":10,"reb":5,"ast":1,"stl":1,"blk":0,"tov":1,"fgm":4,"fga":9,"tpm":2,"tpa":7,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"John Tonje","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":3,"reb":1,"ast":0,"stl":0,"blk":0,"tov":0,"fgm":1,"fga":1,"tpm":1,"tpa":1,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Robert Williams III","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":0,"reb":7,"ast":0,"stl":0,"blk":0,"tov":2,"fgm":0,"fga":4,"tpm":0,"tpa":0,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Micah Potter","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":0,"reb":0,"ast":0,"stl":0,"blk":0,"tov":0,"fgm":0,"fga":0,"tpm":0,"tpa":0,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Branden Carlson","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":3,"reb":1,"ast":1,"stl":0,"blk":0,"tov":0,"fgm":1,"fga":3,"tpm":1,"tpa":2,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Scoot Henderson","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":11,"reb":4,"ast":2,"stl":2,"blk":0,"tov":3,"fgm":3,"fga":11,"tpm":2,"tpa":7,"ftm":3,"fta":4},
+  {"d":"2026-12-15","p":"Chris Youngblood","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":3,"reb":0,"ast":1,"stl":0,"blk":0,"tov":0,"fgm":1,"fga":1,"tpm":1,"tpa":1,"ftm":0,"fta":0},
+  {"d":"2026-12-15","p":"Sidy Cissoko","t":"POR","o":"DEN","h":1,"r":"L 111-120","pts":9,"reb":5,"ast":0,"stl":2,"blk":0,"tov":1,"fgm":1,"fga":4,"tpm":1,"tpa":3,"ftm":6,"fta":6}
 ],"teams":[
   {"d":"2026-02-21","t":"NOP","o":"PHI","h":1,"r":"W 126-111","pf":126,"pa":111,"reb":49,"ast":25,"stl":5,"blk":8,"tov":14,"fgm":40,"fga":81,"tpm":17,"tpa":34,"ftm":29,"fta":38},
   {"d":"2026-02-21","t":"SAC","o":"SAS","h":0,"r":"L 122-139","pf":122,"pa":139,"reb":35,"ast":33,"stl":11,"blk":7,"tov":12,"fgm":45,"fga":96,"tpm":9,"tpa":32,"ftm":23,"fta":25},
@@ -22296,5 +22318,7 @@ window.NBA_LOG = {"updated":"2026-12-15","rows":[
   {"d":"2026-12-14","t":"LAL","o":"NOP","h":1,"r":"W 111-103","pf":111,"pa":103,"reb":42,"ast":29,"stl":13,"blk":9,"tov":18,"fgm":43,"fga":84,"tpm":12,"tpa":38,"ftm":13,"fta":19},
   {"d":"2026-12-14","t":"NOP","o":"LAL","h":0,"r":"L 103-111","pf":103,"pa":111,"reb":38,"ast":21,"stl":6,"blk":6,"tov":17,"fgm":39,"fga":87,"tpm":8,"tpa":27,"ftm":17,"fta":21},
   {"d":"2026-12-15","t":"CLE","o":"SAS","h":1,"r":"L 113-117","pf":113,"pa":117,"reb":43,"ast":25,"stl":4,"blk":4,"tov":16,"fgm":36,"fga":77,"tpm":13,"tpa":32,"ftm":28,"fta":34},
-  {"d":"2026-12-15","t":"SAS","o":"CLE","h":0,"r":"W 117-113","pf":117,"pa":113,"reb":41,"ast":29,"stl":10,"blk":2,"tov":8,"fgm":41,"fga":90,"tpm":12,"tpa":33,"ftm":23,"fta":31}
+  {"d":"2026-12-15","t":"SAS","o":"CLE","h":0,"r":"W 117-113","pf":117,"pa":113,"reb":41,"ast":29,"stl":10,"blk":2,"tov":8,"fgm":41,"fga":90,"tpm":12,"tpa":33,"ftm":23,"fta":31},
+  {"d":"2026-12-15","t":"POR","o":"DEN","h":1,"r":"L 111-120","pf":111,"pa":120,"reb":45,"ast":20,"stl":8,"blk":2,"tov":18,"fgm":35,"fga":83,"tpm":13,"tpa":41,"ftm":28,"fta":34},
+  {"d":"2026-12-15","t":"DEN","o":"POR","h":0,"r":"W 120-111","pf":120,"pa":111,"reb":38,"ast":23,"stl":14,"blk":2,"tov":16,"fgm":38,"fga":75,"tpm":9,"tpa":24,"ftm":35,"fta":42}
 ]};
